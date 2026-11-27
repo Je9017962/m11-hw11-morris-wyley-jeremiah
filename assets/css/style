@@ -1,0 +1,22 @@
+/* Minimal custom CSS: fonts and colors only. Layout and spacing come from Bootstrap. */
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-padding-top: 70px; /* keeps section headings visible below the sticky navbar */
+}
+
+.hero {
+  background: linear-gradient(135deg, #0d6efd, #6f42c1);
+}
+
+.profile-photo {
+  max-width: 250px;
+}
+
+/* Keep hobby card photos the same height */
+.hobby-img {
+  height: 220px;
+  object-fit: cover;
+}
